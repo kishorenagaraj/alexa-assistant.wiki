@@ -7,7 +7,6 @@ Below are the instructions to solve the issue:
 3. save it as s3 template, copy the url, exit the designer and apply the template with the new url.
 4. Open Cloudformation-> AlexaAssitant -> Resources -> AlexaSkillFunction
 5. Scroll down to find Function Code section, in the drop down select, upload a zip file, choose runtime as Node.js8.10
-6. Download the zip file from the below link:
-https://alexaassistantcode.s3-eu-west-1.amazonaws.com/index_1.2.zip
-7.Upload this file.
+6. Download the zip file from this link: https://alexaassistantcode.s3-eu-west-1.amazonaws.com/index_1.2.zip
+7. Upload this file.
 8. Click on save in the top right corner of the page.
